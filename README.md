@@ -34,7 +34,6 @@ I2C-Master-Slave-Verilog/
 │   └── i2c_master_tb.v
 ├── Simulation/
 │   └── i2c_waveform.png
-├── Documentation/
 └── README.md
 ```
 
